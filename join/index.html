@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Join Roundtable</title>
+  <style>
+    :root { background: #f7f7f1; color: #18362e; font: 16px/1.5 system-ui, sans-serif; }
+    body { margin: 0; }
+    main { box-sizing: border-box; width: min(100% - 32px, 460px); margin: 12vh auto 0; padding: 26px;
+      background: #fffefa; border: 1px solid #dce4d8; border-radius: 20px; }
+    .brand { display: flex; align-items: center; gap: 9px; font-weight: 800; }
+    .mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px;
+      background: #18362e; color: #d9ed9b; font-size: 24px; }
+    h1 { margin: 20px 0 6px; font-size: clamp(1.8rem, 6vw, 2.35rem); line-height: 1.12; letter-spacing: -.04em; }
+    p { margin: 0 0 15px; color: #52645a; }
+    .actions { display: grid; gap: 8px; }
+    a, button { box-sizing: border-box; display: grid; min-height: 44px; place-items: center;
+      padding: 8px 12px; border: 1px solid #dce4d8; border-radius: 11px; background: #fffefa;
+      font: inherit; font-weight: 700; color: #205746; text-decoration: none; cursor: pointer; }
+    a { background: #205746; color: white; }
+    [hidden], .actions [hidden] { display: none; }
+    #status { min-height: 1.5em; margin: 7px 0 0; font-size: .86rem; }
+    textarea { box-sizing: border-box; width: 100%; margin-top: 8px; font: inherit; }
+  </style>
+  <script src="invite.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="mark" aria-hidden="true">♠</span>Roundtable</div>
+    <h1>Join the table</h1>
+    <p>Install or update Roundtable, then tap the invite in your original message again.</p>
+    <div class="actions">
+      <a href="https://play.google.com/store/apps/details?id=com.shivendra.roundtable">Get Roundtable on Google Play</a>
+      <button id="copy" type="button" hidden>Copy invite</button>
+    </div>
+    <textarea id="invite" aria-label="Invite to copy" rows="3" readonly hidden></textarea>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>

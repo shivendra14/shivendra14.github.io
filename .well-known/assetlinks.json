@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.shivendra.roundtable",
+      "sha256_cert_fingerprints": [
+        "34:A5:67:61:20:FA:2B:72:7D:9B:2D:DE:A3:E5:D2:99:23:F5:9B:1C:F1:92:95:83:5C:74:23:53:7A:02:24:FD"
+      ]
+    }
+  }
+]
